@@ -1,5 +1,4 @@
 public class AgeComparator {
-    public class Main {
         public static void main(String[] args) {
             // Возрасты трёх людей
             int vasyaAge = 29;
@@ -48,4 +47,3 @@ public class AgeComparator {
             System.out.println("Maximal age: " + max);
         }
     }
-}
